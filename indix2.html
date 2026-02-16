@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var arr = [1, 2, 3, 4, 5, 6];
+      function mapkicopy(arr, fun) {
+        var newarr = [];
+        for (var i = 0; i < arr.length; i++) {
+          newarr.push(fun(arr[i]));
+        }
+        return newarr;
+      }
+
+    var rel =  mapkicopy(arr, function (value) {
+        return value + 3;
+      });
+      console.log(rel);
+    </script>
+  </body>
+</html>
